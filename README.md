@@ -4,13 +4,10 @@
 
 <div align="center">
 
-  <a href="mailto:kontakt@caesarek.pl">
+  <a href="mailto:kontakt@kodaic.pl">
     <img src="https://img.shields.io/badge/Email-Kontakt-white?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" />
   </a>
-  <a href="https://discord.gg/GKqRTzjnMG">
-    <img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  </a>
-  <a href="https://caesarek.pl">
+  <a href="https://kodaic.pl">
     <img src="https://img.shields.io/badge/Website-Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" />
   </a>
 
